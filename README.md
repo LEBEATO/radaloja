@@ -1,8 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
 
-First, run the development server:
+# Nome do Projeto: Sua Loja de Roupas Online
+
+## 🛍️ Sobre o Projeto
+
+Este projeto é uma loja de roupas online completa, desenvolvida para proporcionar uma experiência de compra fluida e intuitiva. O objetivo principal é permitir que os usuários naveguem por produtos, adicionem itens ao carrinho e finalizem a compra. A loja conta com um sistema de login seguro e um fluxo de checkout simplificado, onde o pedido é enviado diretamente para o WhatsApp do lojista.
+
+---
+
+## ✨ Funcionalidades Principais
+
+* Autenticação de Usuário: Sistema de login seguro usando Supabase.
+* Catálogo de Produtos: Exibição de produtos com detalhes (nome, preço, etc.).
+* Carrinho de Compras: Adicione, remova e gerencie itens antes de finalizar a compra.
+* Cálculo de Frete: O usuário pode inserir o CEP para estimar o valor do frete.
+* Checkout Simplificado: Geração e envio do pedido diretamente para o WhatsApp do lojista.
+* Interface Moderna: Design responsivo e atraente, construído com Shadcn UI e Tailwind CSS.
+
+---
+
+## 🚀 Tecnologias Utilizadas
+
+Este projeto foi construído com as seguintes tecnologias e ferramentas:
+
+* Frontend:
+    * Next.js 15: Framework React para desenvolvimento de aplicações web.
+    * TypeScript: Linguagem para tipagem estática, garantindo maior segurança e escalabilidade.
+    * Tailwind CSS: Framework de CSS utilitário para design rápido e customizável.
+    * Shadcn UI: Componentes de interface de usuário reutilizáveis e acessíveis.
+
+* Backend:
+    * Supabase: Plataforma de código aberto para autenticação de usuários e banco de dados.
+
+---
+
+## 🛠️ Como Executar o Projeto Localmente
+
+Siga estas instruções para configurar e rodar o projeto em sua máquina local.
+
+1. Pré-requisitos:
+
+* Node.js (versão 18.x ou superior)
+* npm ou yarn
+
+2. Clone o repositório:
+
+`bash
+git clone [https://github.com/LEBEATO](https://github.com/LEBEATO/RADALOJA.git)
+cd seu-repositorio
 
 ```bash
 npm run dev
@@ -14,23 +59,3 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
